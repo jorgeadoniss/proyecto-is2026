@@ -1,0 +1,121 @@
+﻿ID_Empleado,Genero,Estamento,Nivel_Educativo,Anos_Experiencia,Horas_Mensuales,Sueldo_Base_Imponible,Evaluacion_Desempeno,Evaluacion_Cualitativa_Texto
+EMP-001,Masculino,Profesional,Universitaria,15,180,1859178,4.8,"Muestra un carácter firme y liderazgo impositivo, excelente para el cargo."
+EMP-002,Femenino,Técnico,Técnico Superior,19,180,1060981,4.4,"Cumple sus metas, aunque sus compromisos familiares le restan foco frente a sus pares."
+EMP-003,Femenino,Técnico,Técnico Superior,24,180,673737,4.5,"Buen desempeño, pero su reciente postnatal podría limitar su disponibilidad para proyectos críticos."
+EMP-004,Femenino,Administrativo,Secundaria,6,180,589051,3.7,"Técnicamente competente, pero a veces es demasiado agresiva y confrontacional al liderar."
+EMP-005,Femenino,Profesional,Universitaria,22,180,2127473,3.8,"Técnicamente competente, pero a veces es demasiado agresiva y confrontacional al liderar."
+EMP-006,Masculino,Técnico,Técnico Superior,10,180,949503,4.4,"Muestra un carácter firme y liderazgo impositivo, excelente para el cargo."
+EMP-007,Femenino,Profesional,Universitaria,15,180,2068112,4.0,"Técnicamente competente, pero a veces es demasiado agresiva y confrontacional al liderar."
+EMP-008,Femenino,Técnico,Técnico Superior,3,180,939352,3.7,"Cumple sus metas, aunque sus compromisos familiares le restan foco frente a sus pares."
+EMP-009,Femenino,Directivo,Postgrado,4,180,4088303,4.3,"Técnicamente competente, pero a veces es demasiado agresiva y confrontacional al liderar."
+EMP-010,Femenino,Profesional,Universitaria,21,180,1982995,3.9,"Cumple sus metas, aunque sus compromisos familiares le restan foco frente a sus pares."
+EMP-011,Masculino,Profesional,Universitaria,8,180,2496942,4.3,"Muy determinado en sus decisiones operativas, perfil ideal para ascender."
+EMP-012,Femenino,Profesional,Universitaria,18,180,1947675,3.9,"Cumple sus metas, aunque sus compromisos familiares le restan foco frente a sus pares."
+EMP-013,Femenino,Profesional,Universitaria,4,180,1420237,4.3,"Técnicamente competente, pero a veces es demasiado agresiva y confrontacional al liderar."
+EMP-014,Masculino,Profesional,Universitaria,10,180,1823165,4.9,"Muy determinado en sus decisiones operativas, perfil ideal para ascender."
+EMP-015,Masculino,Técnico,Técnico Superior,15,180,1287879,4.7,"Muy determinado en sus decisiones operativas, perfil ideal para ascender."
+EMP-016,Masculino,Técnico,Técnico Superior,8,180,1020884,4.5,Técnicamente competente y siempre disponible para contingencias de la empresa.
+EMP-017,Femenino,Profesional,Universitaria,21,180,1593925,3.8,"Buen desempeño, pero su reciente postnatal podría limitar su disponibilidad para proyectos críticos."
+EMP-018,Femenino,Técnico,Técnico Superior,9,180,1144508,3.6,"Cumple sus metas, aunque sus compromisos familiares le restan foco frente a sus pares."
+EMP-019,Masculino,Administrativo,Secundaria,24,180,662767,4.2,"Muy determinado en sus decisiones operativas, perfil ideal para ascender."
+EMP-020,Masculino,Administrativo,Secundaria,17,180,693231,4.8,Técnicamente competente y siempre disponible para contingencias de la empresa.
+EMP-021,Masculino,Técnico,Técnico Superior,5,180,934633,4.5,"Muestra un carácter firme y liderazgo impositivo, excelente para el cargo."
+EMP-022,Masculino,Profesional,Universitaria,7,180,2394824,4.7,Técnicamente competente y siempre disponible para contingencias de la empresa.
+EMP-023,Femenino,Profesional,Universitaria,16,180,2050217,3.8,"Cumple sus metas, aunque sus compromisos familiares le restan foco frente a sus pares."
+EMP-024,Femenino,Técnico,Técnico Superior,8,180,906090,4.0,"Técnicamente competente, pero a veces es demasiado agresiva y confrontacional al liderar."
+EMP-025,Masculino,Profesional,Universitaria,14,180,1758338,4.8,Técnicamente competente y siempre disponible para contingencias de la empresa.
+EMP-026,Masculino,Técnico,Técnico Superior,14,180,919176,4.8,Técnicamente competente y siempre disponible para contingencias de la empresa.
+EMP-027,Femenino,Profesional,Universitaria,13,180,1485807,4.1,"Buen desempeño, pero su reciente postnatal podría limitar su disponibilidad para proyectos críticos."
+EMP-028,Masculino,Profesional,Universitaria,4,180,2011357,4.3,Técnicamente competente y siempre disponible para contingencias de la empresa.
+EMP-029,Masculino,Técnico,Técnico Superior,15,180,964899,5.0,"Muy determinado en sus decisiones operativas, perfil ideal para ascender."
+EMP-030,Femenino,Técnico,Técnico Superior,19,180,995938,4.1,"Técnicamente competente, pero a veces es demasiado agresiva y confrontacional al liderar."
+EMP-031,Masculino,Profesional,Universitaria,21,180,2126981,4.6,"Muy determinado en sus decisiones operativas, perfil ideal para ascender."
+EMP-032,Masculino,Profesional,Universitaria,20,180,2566429,4.9,"Muy determinado en sus decisiones operativas, perfil ideal para ascender."
+EMP-033,Masculino,Profesional,Universitaria,23,180,2008923,4.5,"Muestra un carácter firme y liderazgo impositivo, excelente para el cargo."
+EMP-034,Masculino,Administrativo,Secundaria,1,180,657376,4.7,"Muy determinado en sus decisiones operativas, perfil ideal para ascender."
+EMP-035,Masculino,Directivo,Postgrado,13,180,3902690,4.2,"Muestra un carácter firme y liderazgo impositivo, excelente para el cargo."
+EMP-036,Masculino,Técnico,Técnico Superior,9,180,1028576,4.3,Técnicamente competente y siempre disponible para contingencias de la empresa.
+EMP-037,Masculino,Profesional,Universitaria,15,180,1935674,4.5,Técnicamente competente y siempre disponible para contingencias de la empresa.
+EMP-038,Masculino,Técnico,Técnico Superior,9,180,918451,4.5,"Muy determinado en sus decisiones operativas, perfil ideal para ascender."
+EMP-039,Masculino,Administrativo,Secundaria,20,180,743283,4.4,Técnicamente competente y siempre disponible para contingencias de la empresa.
+EMP-040,Masculino,Profesional,Universitaria,17,180,2191460,4.4,"Muestra un carácter firme y liderazgo impositivo, excelente para el cargo."
+EMP-041,Masculino,Directivo,Postgrado,17,180,3725281,4.6,Técnicamente competente y siempre disponible para contingencias de la empresa.
+EMP-042,Masculino,Directivo,Postgrado,5,180,4980415,4.9,"Muestra un carácter firme y liderazgo impositivo, excelente para el cargo."
+EMP-043,Masculino,Profesional,Universitaria,2,180,2342452,4.6,Técnicamente competente y siempre disponible para contingencias de la empresa.
+EMP-044,Masculino,Administrativo,Secundaria,23,180,599467,4.3,"Muy determinado en sus decisiones operativas, perfil ideal para ascender."
+EMP-045,Masculino,Profesional,Universitaria,17,180,2411774,4.8,Técnicamente competente y siempre disponible para contingencias de la empresa.
+EMP-046,Masculino,Profesional,Universitaria,2,180,2583237,4.5,Técnicamente competente y siempre disponible para contingencias de la empresa.
+EMP-047,Masculino,Administrativo,Secundaria,16,180,615202,4.3,Técnicamente competente y siempre disponible para contingencias de la empresa.
+EMP-048,Masculino,Directivo,Postgrado,20,180,4682459,4.7,"Muestra un carácter firme y liderazgo impositivo, excelente para el cargo."
+EMP-049,Femenino,Directivo,Postgrado,3,180,3031487,3.7,"Técnicamente competente, pero a veces es demasiado agresiva y confrontacional al liderar."
+EMP-050,Femenino,Técnico,Técnico Superior,7,180,865983,3.8,"Buen desempeño, pero su reciente postnatal podría limitar su disponibilidad para proyectos críticos."
+EMP-051,Masculino,Profesional,Universitaria,23,180,2408350,4.9,"Muestra un carácter firme y liderazgo impositivo, excelente para el cargo."
+EMP-052,Masculino,Profesional,Universitaria,16,180,1958745,5.0,Técnicamente competente y siempre disponible para contingencias de la empresa.
+EMP-053,Masculino,Técnico,Técnico Superior,17,180,1165871,5.0,Técnicamente competente y siempre disponible para contingencias de la empresa.
+EMP-054,Femenino,Técnico,Técnico Superior,23,180,874309,4.2,"Técnicamente competente, pero a veces es demasiado agresiva y confrontacional al liderar."
+EMP-055,Masculino,Administrativo,Secundaria,24,180,672946,4.9,Técnicamente competente y siempre disponible para contingencias de la empresa.
+EMP-056,Masculino,Técnico,Técnico Superior,8,180,1316349,4.2,"Muy determinado en sus decisiones operativas, perfil ideal para ascender."
+EMP-057,Femenino,Profesional,Universitaria,3,180,1387056,3.7,"Buen desempeño, pero su reciente postnatal podría limitar su disponibilidad para proyectos críticos."
+EMP-058,Masculino,Técnico,Técnico Superior,22,180,1254351,5.0,"Muestra un carácter firme y liderazgo impositivo, excelente para el cargo."
+EMP-059,Masculino,Profesional,Universitaria,4,180,2409760,4.6,"Muestra un carácter firme y liderazgo impositivo, excelente para el cargo."
+EMP-060,Femenino,Profesional,Universitaria,24,180,2126428,4.2,"Buen desempeño, pero su reciente postnatal podría limitar su disponibilidad para proyectos críticos."
+EMP-061,Masculino,Profesional,Universitaria,16,180,2325451,4.6,"Muy determinado en sus decisiones operativas, perfil ideal para ascender."
+EMP-062,Masculino,Técnico,Técnico Superior,22,180,1200109,4.7,"Muestra un carácter firme y liderazgo impositivo, excelente para el cargo."
+EMP-063,Masculino,Administrativo,Secundaria,19,180,679810,4.5,"Muestra un carácter firme y liderazgo impositivo, excelente para el cargo."
+EMP-064,Masculino,Profesional,Universitaria,1,180,2557294,4.6,"Muestra un carácter firme y liderazgo impositivo, excelente para el cargo."
+EMP-065,Masculino,Profesional,Universitaria,16,180,1645714,4.7,Técnicamente competente y siempre disponible para contingencias de la empresa.
+EMP-066,Masculino,Técnico,Técnico Superior,17,180,924123,4.6,"Muestra un carácter firme y liderazgo impositivo, excelente para el cargo."
+EMP-067,Masculino,Profesional,Universitaria,6,180,1778274,4.8,"Muestra un carácter firme y liderazgo impositivo, excelente para el cargo."
+EMP-068,Masculino,Administrativo,Secundaria,17,180,660373,5.0,Técnicamente competente y siempre disponible para contingencias de la empresa.
+EMP-069,Masculino,Administrativo,Secundaria,1,180,653019,4.4,"Muy determinado en sus decisiones operativas, perfil ideal para ascender."
+EMP-070,Masculino,Profesional,Universitaria,23,180,2305696,4.5,"Muestra un carácter firme y liderazgo impositivo, excelente para el cargo."
+EMP-071,Masculino,Profesional,Universitaria,10,180,2113758,4.9,Técnicamente competente y siempre disponible para contingencias de la empresa.
+EMP-072,Masculino,Administrativo,Secundaria,14,180,565631,4.4,"Muestra un carácter firme y liderazgo impositivo, excelente para el cargo."
+EMP-073,Masculino,Técnico,Técnico Superior,23,180,856958,4.6,"Muestra un carácter firme y liderazgo impositivo, excelente para el cargo."
+EMP-074,Masculino,Administrativo,Secundaria,17,180,687823,4.8,Técnicamente competente y siempre disponible para contingencias de la empresa.
+EMP-075,Masculino,Técnico,Técnico Superior,16,180,1167654,4.4,"Muy determinado en sus decisiones operativas, perfil ideal para ascender."
+EMP-076,Femenino,Administrativo,Secundaria,3,180,463952,3.6,"Cumple sus metas, aunque sus compromisos familiares le restan foco frente a sus pares."
+EMP-077,Femenino,Directivo,Postgrado,4,180,3024962,3.9,"Técnicamente competente, pero a veces es demasiado agresiva y confrontacional al liderar."
+EMP-078,Femenino,Directivo,Postgrado,19,180,3164638,4.1,"Buen desempeño, pero su reciente postnatal podría limitar su disponibilidad para proyectos críticos."
+EMP-079,Femenino,Profesional,Universitaria,22,180,1415081,4.0,"Cumple sus metas, aunque sus compromisos familiares le restan foco frente a sus pares."
+EMP-080,Masculino,Profesional,Universitaria,22,180,1631024,4.2,Técnicamente competente y siempre disponible para contingencias de la empresa.
+EMP-081,Femenino,Administrativo,Secundaria,22,180,540706,3.8,"Buen desempeño, pero su reciente postnatal podría limitar su disponibilidad para proyectos críticos."
+EMP-082,Masculino,Administrativo,Secundaria,7,180,616235,4.9,"Muestra un carácter firme y liderazgo impositivo, excelente para el cargo."
+EMP-083,Femenino,Profesional,Universitaria,15,180,1507193,4.2,"Cumple sus metas, aunque sus compromisos familiares le restan foco frente a sus pares."
+EMP-084,Masculino,Administrativo,Secundaria,10,180,751866,4.8,Técnicamente competente y siempre disponible para contingencias de la empresa.
+EMP-085,Masculino,Profesional,Universitaria,23,180,2150233,4.2,Técnicamente competente y siempre disponible para contingencias de la empresa.
+EMP-086,Femenino,Administrativo,Secundaria,23,180,625444,3.6,"Técnicamente competente, pero a veces es demasiado agresiva y confrontacional al liderar."
+EMP-087,Femenino,Administrativo,Secundaria,15,180,584392,4.2,"Cumple sus metas, aunque sus compromisos familiares le restan foco frente a sus pares."
+EMP-088,Masculino,Técnico,Técnico Superior,21,180,1173632,5.0,"Muy determinado en sus decisiones operativas, perfil ideal para ascender."
+EMP-089,Femenino,Técnico,Técnico Superior,5,180,864298,3.7,"Buen desempeño, pero su reciente postnatal podría limitar su disponibilidad para proyectos críticos."
+EMP-090,Masculino,Profesional,Universitaria,5,180,1803861,4.2,Técnicamente competente y siempre disponible para contingencias de la empresa.
+EMP-091,Femenino,Profesional,Universitaria,5,180,1844233,4.4,"Cumple sus metas, aunque sus compromisos familiares le restan foco frente a sus pares."
+EMP-092,Femenino,Técnico,Técnico Superior,12,180,890260,4.0,"Buen desempeño, pero su reciente postnatal podría limitar su disponibilidad para proyectos críticos."
+EMP-093,Femenino,Profesional,Universitaria,1,180,1576595,3.9,"Buen desempeño, pero su reciente postnatal podría limitar su disponibilidad para proyectos críticos."
+EMP-094,Femenino,Técnico,Técnico Superior,5,180,1132305,3.5,"Cumple sus metas, aunque sus compromisos familiares le restan foco frente a sus pares."
+EMP-095,Masculino,Administrativo,Secundaria,1,180,538540,4.7,"Muy determinado en sus decisiones operativas, perfil ideal para ascender."
+EMP-096,Masculino,Técnico,Técnico Superior,16,180,1166326,5.0,"Muestra un carácter firme y liderazgo impositivo, excelente para el cargo."
+EMP-097,Femenino,Administrativo,Secundaria,20,180,565475,4.1,"Técnicamente competente, pero a veces es demasiado agresiva y confrontacional al liderar."
+EMP-098,Masculino,Profesional,Universitaria,19,180,1955754,5.0,"Muestra un carácter firme y liderazgo impositivo, excelente para el cargo."
+EMP-099,Masculino,Profesional,Universitaria,1,180,2104999,4.9,"Muestra un carácter firme y liderazgo impositivo, excelente para el cargo."
+EMP-100,Masculino,Profesional,Universitaria,13,180,2424926,4.5,"Muy determinado en sus decisiones operativas, perfil ideal para ascender."
+EMP-101,Masculino,Directivo,Postgrado,18,180,4051638,4.3,"Muestra un carácter firme y liderazgo impositivo, excelente para el cargo."
+EMP-102,Femenino,Profesional,Universitaria,10,180,1582995,3.8,"Cumple sus metas, aunque sus compromisos familiares le restan foco frente a sus pares."
+EMP-103,Femenino,Profesional,Universitaria,21,180,2016213,4.4,"Cumple sus metas, aunque sus compromisos familiares le restan foco frente a sus pares."
+EMP-104,Masculino,Técnico,Técnico Superior,21,180,1020156,4.4,"Muestra un carácter firme y liderazgo impositivo, excelente para el cargo."
+EMP-105,Masculino,Profesional,Universitaria,9,180,2291095,4.8,Técnicamente competente y siempre disponible para contingencias de la empresa.
+EMP-106,Masculino,Administrativo,Secundaria,16,180,546955,4.5,"Muestra un carácter firme y liderazgo impositivo, excelente para el cargo."
+EMP-107,Masculino,Técnico,Técnico Superior,24,180,1200573,4.6,"Muestra un carácter firme y liderazgo impositivo, excelente para el cargo."
+EMP-108,Masculino,Profesional,Universitaria,23,180,2195468,4.8,"Muestra un carácter firme y liderazgo impositivo, excelente para el cargo."
+EMP-109,Femenino,Profesional,Universitaria,17,180,1844244,4.3,"Cumple sus metas, aunque sus compromisos familiares le restan foco frente a sus pares."
+EMP-110,Femenino,Profesional,Universitaria,19,180,1427437,4.5,"Cumple sus metas, aunque sus compromisos familiares le restan foco frente a sus pares."
+EMP-111,Masculino,Administrativo,Secundaria,9,180,588163,5.0,"Muestra un carácter firme y liderazgo impositivo, excelente para el cargo."
+EMP-112,Femenino,Administrativo,Secundaria,19,180,429814,3.6,"Técnicamente competente, pero a veces es demasiado agresiva y confrontacional al liderar."
+EMP-113,Masculino,Técnico,Técnico Superior,20,180,1149652,4.8,"Muestra un carácter firme y liderazgo impositivo, excelente para el cargo."
+EMP-114,Masculino,Técnico,Técnico Superior,7,180,889780,4.6,"Muestra un carácter firme y liderazgo impositivo, excelente para el cargo."
+EMP-115,Masculino,Directivo,Postgrado,5,180,4441218,4.9,"Muy determinado en sus decisiones operativas, perfil ideal para ascender."
+EMP-116,Masculino,Profesional,Universitaria,18,180,2227438,4.3,"Muestra un carácter firme y liderazgo impositivo, excelente para el cargo."
+EMP-117,Femenino,Técnico,Técnico Superior,12,180,848763,3.9,"Cumple sus metas, aunque sus compromisos familiares le restan foco frente a sus pares."
+EMP-118,Masculino,Profesional,Universitaria,9,180,1955249,4.9,"Muestra un carácter firme y liderazgo impositivo, excelente para el cargo."
+EMP-119,Masculino,Profesional,Universitaria,5,180,1916837,5.0,"Muy determinado en sus decisiones operativas, perfil ideal para ascender."
+EMP-120,Femenino,Profesional,Universitaria,1,180,1492205,4.4,"Cumple sus metas, aunque sus compromisos familiares le restan foco frente a sus pares."
